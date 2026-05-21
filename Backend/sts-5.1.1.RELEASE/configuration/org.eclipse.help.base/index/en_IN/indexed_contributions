@@ -1,0 +1,20 @@
+#This is a generated file; do not edit.
+#Sat May 09 10:34:58 IST 2026
+org.eclipse.egit.doc=org.eclipse.egit.doc\n7.6.0.202603022253-r
+org.eclipse.epp.mpc.help.ui=org.eclipse.epp.mpc.help.ui\n1.13.0.v20250727-0825
+org.eclipse.epp.mpc.ui=org.eclipse.epp.mpc.ui\n1.13.0.v20250814-1447
+org.eclipse.help=org.eclipse.help\n3.11.0.v20251227-1159
+org.eclipse.help.base=org.eclipse.help.base\n4.6.0.v20260226-0420
+org.eclipse.jdt=org.eclipse.jdt\n3.19.1200.v20260226-0420
+org.eclipse.jdt.doc.user=org.eclipse.jdt.doc.user\n3.15.2800.v20251129-1442
+org.eclipse.linuxtools.docker.docs=org.eclipse.linuxtools.docker.docs\n5.22.0.202603032107
+org.eclipse.m2e.core.ui=org.eclipse.m2e.core.ui\n2.4.101.20251127-1007
+org.eclipse.mylyn.wikitext.help.ui=org.eclipse.mylyn.wikitext.help.ui\n4.10.0.v20260106-1815
+org.eclipse.pde=org.eclipse.pde\n3.13.3400.v20260226-0420
+org.eclipse.pde.doc.user=org.eclipse.pde.doc.user\n3.17.400.v20251128-1552
+org.eclipse.platform=org.eclipse.platform\n4.39.0.v20260226-0420
+org.eclipse.platform.doc.user=org.eclipse.platform.doc.user\n4.39.0.v20260213-1420
+org.eclipse.ui.cheatsheets=org.eclipse.ui.cheatsheets\n3.9.0.v20260106-0853
+org.eclipse.ui.intro=org.eclipse.ui.intro\n3.8.0.v20251219-1227
+org.eclipse.ui.intro.universal=org.eclipse.ui.intro.universal\n3.6.0.v20251219-1227
+org.eclipse.wst.server.ui.doc.user=org.eclipse.wst.server.ui.doc.user\n1.1.600.v201901310132
